@@ -1,8 +1,8 @@
 # Beginner Scala Project for Databricks
 
 A small starting point for learning Scala with Databricks. It includes a
-Scala Hello World notebook source and sample employee data. The existing
-`employees.scala` file is a guided Spark DataFrame exercise.
+Scala basics notebook, sample employee data, and a guided Spark DataFrame
+exercise in `employees.scala`.
 
 ## Project structure
 
@@ -19,11 +19,13 @@ Scala Hello World notebook source and sample employee data. The existing
 └── README.md
 ```
 
-## Run Hello World in Databricks
+## Run the Scala basics notebook in Databricks
 
 1. Import `src/main/scala/HelloWorld.scala` into your Databricks workspace.
 2. Attach the notebook to Scala-compatible compute.
-3. Run the cell. It prints `Hello, Databricks!`.
+3. Run the cells in order. The examples cover printing, values and variables,
+   basic types, `if`/`else`, `for` and `while` loops, functions, lists, and
+   `match` expressions.
 
 ## Use the sample data
 
